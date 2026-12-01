@@ -1,0 +1,92 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=1.9cm]{geometry}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.05}
+
+\title{\vspace{-1.6cm}Conflictividad minera en los reportes de la Defensoría\\ y en la radio local de Amazonas, agosto 2025 -- julio 2026}
+\author{Ricardo Huamán}
+\date{30 de noviembre de 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.8cm}
+
+\section*{Pregunta}
+¿Cómo cambió la conflictividad social en el Perú ---y en particular la vinculada a la minería--- entre agosto de 2025 y julio de 2026, y qué de ella llega a la radio local de Amazonas, uno de los departamentos donde los conflictos aumentaron?
+
+\section*{Fuentes y extracción}
+\textbf{Reportes de la Defensoría del Pueblo.} Diez reportes mensuales de conflictos sociales (N.º 258 a 269; no se incluyeron noviembre de 2025 ni enero de 2026), cinco páginas cada uno, escaneados como imagen: 50 páginas con 80 cuadros. Se pasaron por OCR con PaddleOCR 3.7 en CPU (\texttt{scripts/ocr\_pdfs.py}, 16 núcleos, unos 35 minutos), que guarda el texto de cada página renglón por renglón y la posición de cada fragmento. De los 80 cuadros, seis aparecen los diez meses; \texttt{scripts/extraer\_cuadros.py} los convierte en seis CSV con una columna \texttt{mes} (716 filas en total). Los cuadros completos se leen del texto; los que tienen celdas vacías, usando las coordenadas. Cada cuadro se valida comprobando que sus filas sumen la fila TOTAL.
+
+\textbf{Radios de Amazonas.} Del catálogo de 348 radios (proyecto Tremor) se tomaron tres de Amazonas que respondieron en la prueba del 30 de noviembre, una por provincia. \texttt{scripts/grabar\_radios.py} grabó 5 minutos de las tres a la vez (21:20 h) y \texttt{scripts/transcribir\_audios.py} transcribió con faster-whisper (\texttt{large-v3-turbo}, CPU). La clasificación de cada tramo en noticia, anuncio, música, publicidad o ruido se hizo a mano sobre la transcripción.
+
+\section*{Lo que dicen los reportes}
+\begin{table}[H]
+\centering\small
+\caption{Conflictos sociales registrados por mes (número de casos)}
+\label{tab:defensoria}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{Socioambientales} & & \multicolumn{2}{c}{Víctimas del mes} & \\
+\cmidrule(lr){4-6}\cmidrule(lr){8-9}
+Mes & Total & Activos & Total & Minería & Hidrocarb. & Nuevos & Muertos & Heridos & Amazonas \\
+\midrule
+Ago 2025 & 195 & 148 & 98 & 59\textsuperscript{a} & 30 & 6  & 0 & 3   & 3 \\
+Set 2025 & 199 & 160 & 98 & 60 & 25 & 15 & 0 & 1   & 3 \\
+Oct 2025 & 197 & 166 & 97 & 60 & 24 & 11 & 2 & 131 & 4 \\
+Dic 2025 & 204 & 164 & 101 & 62 & 23 & 10 & 0 & 0  & 6 \\
+Feb 2026 & 192 & 165 & 98 & 65 & 16 & 8  & 0 & 1   & 6 \\
+Mar 2026 & 193 & 161 & 98 & 65 & 16 & 2  & 1 & 2   & 6 \\
+Abr 2026 & 190 & 159 & 97 & 64 & 17 & 2  & 1 & 4   & 6 \\
+May 2026 & 195 & 153 & 98 & 64 & 17 & 8\textsuperscript{b} & 0 & 0 & 6 \\
+Jun 2026 & 197 & 151 & 96 & 61 & 18 & 6  & 0 & 0   & 6 \\
+Jul 2026 & 191 & 150 & 94 & 61 & 16 & 4  & 0 & 7\textsuperscript{c} & 6 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.3em}
+\parbox{0.95\linewidth}{\footnotesize Fuente: Defensoría del Pueblo, reportes mensuales N.º 258--269; elaboración propia a partir de \texttt{datos/*.csv}. \textsuperscript{a}Las actividades suman 100, aunque el reporte da un total de 98. \textsuperscript{b}El reporte de julio corrige mayo a 4. \textsuperscript{c}La fila TOTAL del reporte dice 0; se usa la suma de los casos (Jimbe, Áncash).}
+\end{table}
+
+\section*{Lo que se escuchó en la radio}
+\begin{table}[H]
+\centering\small
+\caption{Radios de Amazonas grabadas el 30 de noviembre de 2026, 21:20 h (5 minutos)}
+\label{tab:radios}
+\begin{tabular}{llp{2.5cm}p{6.9cm}}
+\toprule
+Radio & Provincia & Resultado & Contenido \\
+\midrule
+Radio Doble R 96.3 & Chachapoyas & Grabó 5,1 min & Solo música: dos canciones (huaynos con dedicatorias a las madres) y un tramo instrumental. 0 noticias, 0 anuncios, 0 publicidad. \\
+La Única Tropical Jumbilla & Bongará & No grabó & El servidor (zeno.fm) rechazó la conexión (HTTP 401). \\
+Radio Calor Bagua Grande & Utcubamba & No grabó & Igual que la anterior (zeno.fm, HTTP 401). \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.3em}
+\parbox{0.95\linewidth}{\footnotesize Fuente: grabación y transcripción propias; \texttt{datos/radios.csv} (noticias y anuncios: sin filas) y \texttt{datos/radios\_otros.csv} (música, publicidad y ruido).}
+\end{table}
+
+\section*{Hallazgo}
+El número total de conflictos casi no cambió (entre 190 y 204 casos al mes), y los socioambientales siguieron siendo cerca de la mitad (94 a 101). Lo que cambió fue \emph{su composición}: los conflictos vinculados a la minería pasaron de 59 a 65 entre agosto de 2025 y febrero de 2026 y se mantuvieron en 61--65, mientras que los de hidrocarburos casi se redujeron a la mitad (de 30 a 16). Así, la minería pasó de explicar el 60\,\% al 65\,\% de los conflictos socioambientales. En el mismo periodo, Amazonas duplicó sus conflictos (de 3 a 6), pero los cinco minutos grabados en su radio no contienen ninguna noticia: con esta muestra no se puede saber si la radio local cubre esos conflictos.
+
+\section*{Limitaciones y errores corregidos}
+\begin{itemize}
+\item \textbf{OCR.} PaddlePaddle 3.3 fallaba en CPU con la aceleración oneDNN; se desactivó, a costa de velocidad. El OCR omitía o leía como «=» los guiones que en el original significan cero, y desordenaba los encabezados de dos líneas (el «\%» salió como «9/6»): los cuadros con huecos se leyeron por coordenadas y los guiones se tomaron como 0.
+\item \textbf{Extracción.} En el cuadro de muertos y heridos, las cifras de la fila TOTAL quedaban unos píxeles por encima de su etiqueta y se perdían; se corrigió asignando cada cifra a su fila por el punto medio entre etiquetas. Tras la corrección, todas las sumas cuadran salvo los errores del propio documento.
+\item \textbf{Errores de la fuente.} Socioambientales de agosto 2025 suman 100 con total 98; la fila TOTAL de víctimas de julio 2026 omite 7 heridos; mayo 2026 aparece con 8 conflictos nuevos y luego con 4; el cuadro 21 de agosto 2025 se titula «julio»; Callao desaparece del cuadro por región desde abril 2026. Faltan noviembre 2025 y enero 2026.
+\item \textbf{Transcripción.} La versión de PyAV instalada (19) no funcionaba con faster-whisper y se fijó en la 15.1. El filtro de voz descartaba todo el canto, por lo que se quitó; Whisper inventó «¡Gracias por ver!» sobre un tramo instrumental, marcado como alucinación.
+\item \textbf{Muestra de radio.} Solo una de tres radios grabó (las de zeno.fm devolvieron error 401, aunque responden fuera del script); 5 minutos a las 21:20 h, sin noticiero, y clasificados a mano. El hallazgo sobre la radio es, por tanto, solo una ausencia en esta muestra.
+\end{itemize}
+
+\end{document}

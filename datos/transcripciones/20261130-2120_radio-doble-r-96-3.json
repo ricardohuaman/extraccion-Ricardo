@@ -1,0 +1,349 @@
+{
+ "audio": "20261130-2120_radio-doble-r-96-3.mp3",
+ "modelo": "large-v3-turbo",
+ "duracion": 307.2,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 22.96,
+   "texto": "Madre, no me olvides, ayúdame desde donde te encuentre",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.267,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 22.96,
+   "fin": 32.12,
+   "texto": "Sola, ando muy sola, en esta vida, madre, cuánto te extraño",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.173,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 32.12,
+   "fin": 37.54,
+   "texto": "Estoy sufriendo y no estás, estoy llorando y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.173,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 37.54,
+   "fin": 42.16,
+   "texto": "¿Por qué te fuiste, madrecita mía?",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.173,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 42.66,
+   "fin": 47.54,
+   "texto": "Estoy sufriendo y no estás, estoy llorando y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.173,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 47.54,
+   "fin": 52.04,
+   "texto": "¿Por qué te fuiste, madrecita mía?",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.173,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 52.96,
+   "fin": 63.64,
+   "texto": "Madre",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.329,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 63.64,
+   "fin": 68.6,
+   "texto": "Es la palabra más maravillosa en esta vida",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.329,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 68.6,
+   "fin": 72.82,
+   "texto": "Porque en ella se resume",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.329,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 72.82,
+   "fin": 75.88,
+   "texto": "Todo el sentimiento divino",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.329,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 75.88,
+   "fin": 80.96,
+   "texto": "Para todas las mamitas lindas",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.329,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 80.96,
+   "fin": 88.96,
+   "texto": "Del Perú y del mundo entero, le canta Charita Listera.",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.561,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 102.96,
+   "fin": 109.1,
+   "texto": "Y por el estello que sí tiene corazón, guavito recos.",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.561,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 110.96,
+   "fin": 119.62,
+   "texto": "Madre, no me olvides",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.247,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 119.62,
+   "fin": 124.82,
+   "texto": "Ayúdame desde donde te encuentre",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.247,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 124.82,
+   "fin": 128.62,
+   "texto": "Sola, ando muy sola",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.247,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 128.62,
+   "fin": 134.0,
+   "texto": "En esta vida, madre, cuánto te extraño",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.247,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 134.0,
+   "fin": 136.96,
+   "texto": "Estoy sufriendo y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.247,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 136.96,
+   "fin": 139.46,
+   "texto": "Estoy llorando y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.247,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 139.46,
+   "fin": 144.0,
+   "texto": "Porque te fuiste, madrecita mía",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.178,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 144.0,
+   "fin": 149.44,
+   "texto": "Estoy sufriendo y no estás, estoy llorando y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.178,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 149.44,
+   "fin": 154.02,
+   "texto": "Porque te fuiste, madrecita mía",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.178,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 154.02,
+   "fin": 160.28,
+   "texto": "Con todo mi amor y cariño",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.178,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 160.28,
+   "fin": 165.26,
+   "texto": "Quiero darles un agradecimiento muy infinito",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.178,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 165.26,
+   "fin": 168.78,
+   "texto": "A mi público maravilloso",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.178,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 168.78,
+   "fin": 172.56,
+   "texto": "Gracias a ustedes",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 172.56,
+   "fin": 177.7,
+   "texto": "Permanecemos aún haciendo más música",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 177.7,
+   "fin": 186.94,
+   "texto": "Estoy sufriendo y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 186.94,
+   "fin": 189.42,
+   "texto": "Estoy llorando y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 189.42,
+   "fin": 191.26,
+   "texto": "¿Por qué te fuiste?",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 192.3,
+   "fin": 194.14,
+   "texto": "Madrecita mi mujer",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 194.14,
+   "fin": 196.92,
+   "texto": "Estoy sufriendo y no estás",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.298,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 196.92,
+   "fin": 203.92,
+   "texto": "Estoy llorando, no estás porque te fuiste, madre es mi familia",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.37,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 203.92,
+   "fin": 217.62,
+   "texto": "Para mi madre querida, rojela aquí se pariapasa",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.37,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 217.62,
+   "fin": 224.56,
+   "texto": "Para la mamita blanca le dora, allí en el cielo",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.37,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 226.92,
+   "fin": 256.9,
+   "texto": "¡Gracias por ver!",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.745,
+   "posible_alucinacion": true
+  },
+  {
+   "inicio": 256.92,
+   "fin": 280.12,
+   "texto": "Inspiración cruzada, orgullo de los morochucos",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.576,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 280.12,
+   "fin": 284.78,
+   "texto": "Sonó el Fredo de la Cruz",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.576,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 286.92,
+   "fin": 291.86,
+   "texto": "Ojos negros de mi vida contigo me va a ser",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.207,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 291.86,
+   "fin": 297.16,
+   "texto": "Ojos negros de mi vida contigo me va a ser",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.207,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 297.16,
+   "fin": 302.84,
+   "texto": "O bien te vas tú conmigo, o bien te quito la vida",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.207,
+   "posible_alucinacion": false
+  },
+  {
+   "inicio": 302.84,
+   "fin": 307.16,
+   "texto": "O bien te vas tú conmigo, o bien te quito la vida",
+   "prob_sin_voz": 0.0,
+   "logprob": -0.207,
+   "posible_alucinacion": false
+  }
+ ],
+ "sin_voz": [
+  {
+   "inicio": 88.96,
+   "fin": 102.96
+  }
+ ]
+}

@@ -1,0 +1,987 @@
+{
+ "pdf": "reporte-265-2026-03-escaneado.pdf",
+ "pagina": 5,
+ "dpi": 200,
+ "cajas": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 265 – Marzo 2026",
+   "confianza": 0.9743,
+   "caja": [
+    867,
+    108,
+    1471,
+    146
+   ]
+  },
+  {
+   "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9996,
+   "caja": [
+    155,
+    247,
+    1252,
+    288
+   ]
+  },
+  {
+   "texto": "Durante el mes se registraron 2 personas heridas y 1 fallecida.",
+   "confianza": 0.9939,
+   "caja": [
+    213,
+    317,
+    1013,
+    361
+   ]
+  },
+  {
+   "texto": "Cuadro N° 23:",
+   "confianza": 0.9953,
+   "caja": [
+    730,
+    461,
+    905,
+    489
+   ]
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, MARZO 2026",
+   "confianza": 0.9926,
+   "caja": [
+    370,
+    490,
+    1263,
+    532
+   ]
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.9995,
+   "caja": [
+    618,
+    529,
+    1016,
+    568
+   ]
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 1.0,
+   "caja": [
+    860,
+    578,
+    971,
+    609
+   ]
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 1.0,
+   "caja": [
+    1272,
+    571,
+    1374,
+    603
+   ]
+  },
+  {
+   "texto": "Lugar-Caso",
+   "confianza": 0.9999,
+   "caja": [
+    330,
+    620,
+    491,
+    654
+   ]
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    1016,
+    619,
+    1090,
+    656
+   ]
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    1419,
+    613,
+    1492,
+    650
+   ]
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    743,
+    642,
+    818,
+    676
+   ]
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "caja": [
+    876,
+    639,
+    962,
+    675
+   ]
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    1147,
+    637,
+    1222,
+    670
+   ]
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "caja": [
+    1273,
+    635,
+    1359,
+    668
+   ]
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    1017,
+    657,
+    1089,
+    690
+   ]
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    1420,
+    654,
+    1490,
+    684
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    768,
+    700,
+    793,
+    730
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    907,
+    698,
+    931,
+    728
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    1173,
+    696,
+    1198,
+    726
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    1304,
+    694,
+    1329,
+    725
+   ]
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    121,
+    707,
+    211,
+    739
+   ]
+  },
+  {
+   "texto": "CASO: Poseción de terrenos - King Group y la",
+   "confianza": 0.9973,
+   "caja": [
+    122,
+    740,
+    625,
+    775
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    769,
+    754,
+    793,
+    785
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    908,
+    752,
+    932,
+    782
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    1175,
+    750,
+    1197,
+    777
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    1306,
+    749,
+    1327,
+    775
+   ]
+  },
+  {
+   "texto": "Empresa Shougang Hierro Perú (Ica)",
+   "confianza": 0.9798,
+   "caja": [
+    123,
+    774,
+    529,
+    809
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9973,
+   "caja": [
+    124,
+    808,
+    478,
+    835
+   ]
+  },
+  {
+   "texto": "Cuadro N° 24:",
+   "confianza": 0.9957,
+   "caja": [
+    734,
+    878,
+    910,
+    908
+   ]
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, MARZO 2025-26",
+   "confianza": 0.9954,
+   "caja": [
+    451,
+    911,
+    1195,
+    948
+   ]
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "caja": [
+    704,
+    949,
+    943,
+    985
+   ]
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    657,
+    1001,
+    724,
+    1031
+   ]
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "caja": [
+    1217,
+    992,
+    1285,
+    1025
+   ]
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9998,
+   "caja": [
+    625,
+    1040,
+    670,
+    1073
+   ]
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    705,
+    1041,
+    763,
+    1076
+   ]
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    794,
+    1039,
+    844,
+    1071
+   ]
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    878,
+    1038,
+    931,
+    1070
+   ]
+  },
+  {
+   "texto": "Nov",
+   "confianza": 1.0,
+   "caja": [
+    959,
+    1036,
+    1020,
+    1070
+   ]
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    1051,
+    1035,
+    1100,
+    1067
+   ]
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "caja": [
+    1132,
+    1035,
+    1188,
+    1066
+   ]
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    1217,
+    1032,
+    1273,
+    1066
+   ]
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    443,
+    1042,
+    510,
+    1080
+   ]
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    1306,
+    1033,
+    1366,
+    1062
+   ]
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    276,
+    1046,
+    336,
+    1076
+   ]
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    366,
+    1045,
+    420,
+    1076
+   ]
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    536,
+    1043,
+    587,
+    1074
+   ]
+  },
+  {
+   "texto": "23",
+   "confianza": 1.0,
+   "caja": [
+    629,
+    1082,
+    667,
+    1113
+   ]
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    723,
+    1082,
+    746,
+    1113
+   ]
+  },
+  {
+   "texto": "131",
+   "confianza": 1.0,
+   "caja": [
+    878,
+    1079,
+    931,
+    1111
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    977,
+    1078,
+    1002,
+    1110
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    1238,
+    1074,
+    1261,
+    1106
+   ]
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "caja": [
+    373,
+    1086,
+    412,
+    1116
+   ]
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "caja": [
+    545,
+    1084,
+    583,
+    1114
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.998,
+   "caja": [
+    270,
+    1127,
+    636,
+    1159
+   ]
+  },
+  {
+   "texto": "Cuadro N° 25:",
+   "confianza": 0.9915,
+   "caja": [
+    739,
+    1235,
+    913,
+    1263
+   ]
+  },
+  {
+   "texto": "PERÚ: MUERTOS EN CONFLICTOS SOCIALES, MARZO 2025-26",
+   "confianza": 0.9991,
+   "caja": [
+    448,
+    1267,
+    1207,
+    1304
+   ]
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "caja": [
+    709,
+    1305,
+    947,
+    1342
+   ]
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    661,
+    1351,
+    729,
+    1381
+   ]
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "caja": [
+    1230,
+    1344,
+    1298,
+    1374
+   ]
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9999,
+   "caja": [
+    629,
+    1392,
+    673,
+    1424
+   ]
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "caja": [
+    709,
+    1392,
+    769,
+    1426
+   ]
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    801,
+    1390,
+    851,
+    1422
+   ]
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    887,
+    1389,
+    939,
+    1421
+   ]
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "caja": [
+    970,
+    1388,
+    1030,
+    1419
+   ]
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    1064,
+    1386,
+    1111,
+    1418
+   ]
+  },
+  {
+   "texto": "Ene",
+   "confianza": 1.0,
+   "caja": [
+    1146,
+    1386,
+    1201,
+    1417
+   ]
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    1233,
+    1384,
+    1287,
+    1415
+   ]
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    1321,
+    1384,
+    1381,
+    1414
+   ]
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    274,
+    1398,
+    335,
+    1428
+   ]
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    365,
+    1395,
+    418,
+    1427
+   ]
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    445,
+    1395,
+    511,
+    1429
+   ]
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    538,
+    1394,
+    589,
+    1425
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    639,
+    1434,
+    665,
+    1465
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    901,
+    1431,
+    925,
+    1462
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    988,
+    1430,
+    1013,
+    1460
+   ]
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    1343,
+    1425,
+    1365,
+    1453
+   ]
+  },
+  {
+   "texto": "2",
+   "confianza": 0.3608,
+   "caja": [
+    1170,
+    1437,
+    1185,
+    1451
+   ]
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9988,
+   "caja": [
+    268,
+    1477,
+    631,
+    1507
+   ]
+  },
+  {
+   "texto": "9.3 ACTUACIONES DEFENSORIALES",
+   "confianza": 0.9997,
+   "caja": [
+    173,
+    1557,
+    706,
+    1592
+   ]
+  },
+  {
+   "texto": "Durante el mes la Defensoría del Pueblo realizó 292 actuaciones defensoriales, de las cuales 216",
+   "confianza": 0.9988,
+   "caja": [
+    230,
+    1618,
+    1491,
+    1664
+   ]
+  },
+  {
+   "texto": "corresponden a acciones de supervisión preventiva, 73 a intermediación, 2 a acciones humanitarias",
+   "confianza": 0.9958,
+   "caja": [
+    229,
+    1651,
+    1493,
+    1701
+   ]
+  },
+  {
+   "texto": "y 3 a acciones de defensa legal",
+   "confianza": 0.9987,
+   "caja": [
+    229,
+    1698,
+    635,
+    1736
+   ]
+  },
+  {
+   "texto": "Cuadro N.° 26:",
+   "confianza": 0.962,
+   "caja": [
+    741,
+    1769,
+    927,
+    1800
+   ]
+  },
+  {
+   "texto": "PERÚ: ACTUACIONES DEFENSORIALES EN CONFLICTOS SOCIALES,",
+   "confianza": 0.9994,
+   "caja": [
+    428,
+    1799,
+    1238,
+    1840
+   ]
+  },
+  {
+   "texto": "SEGÚN TIPO, MARZO 2026",
+   "confianza": 0.978,
+   "caja": [
+    666,
+    1840,
+    1004,
+    1875
+   ]
+  },
+  {
+   "texto": "(Número de actuaciones)",
+   "confianza": 0.9999,
+   "caja": [
+    676,
+    1877,
+    994,
+    1913
+   ]
+  },
+  {
+   "texto": "Tipo de intervención",
+   "confianza": 1.0,
+   "caja": [
+    630,
+    1917,
+    888,
+    1954
+   ]
+  },
+  {
+   "texto": "Cantidad",
+   "confianza": 1.0,
+   "caja": [
+    1085,
+    1911,
+    1202,
+    1946
+   ]
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    456,
+    1965,
+    546,
+    1997
+   ]
+  },
+  {
+   "texto": "292",
+   "confianza": 1.0,
+   "caja": [
+    1116,
+    1957,
+    1171,
+    1988
+   ]
+  },
+  {
+   "texto": "Supervisión preventiva",
+   "confianza": 1.0,
+   "caja": [
+    458,
+    2003,
+    752,
+    2041
+   ]
+  },
+  {
+   "texto": "214",
+   "confianza": 1.0,
+   "caja": [
+    1117,
+    1999,
+    1172,
+    2030
+   ]
+  },
+  {
+   "texto": "57",
+   "confianza": 1.0,
+   "caja": [
+    1124,
+    2041,
+    1166,
+    2075
+   ]
+  },
+  {
+   "texto": "Pedidos de acceso a la información.",
+   "confianza": 0.9902,
+   "caja": [
+    459,
+    2046,
+    897,
+    2081
+   ]
+  },
+  {
+   "texto": "13",
+   "confianza": 1.0,
+   "caja": [
+    1125,
+    2081,
+    1166,
+    2117
+   ]
+  },
+  {
+   "texto": "Visitas de inspección.",
+   "confianza": 1.0,
+   "caja": [
+    459,
+    2091,
+    724,
+    2124
+   ]
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 93",
+   "confianza": 0.9962,
+   "caja": [
+    206,
+    2178,
+    1517,
+    2228
+   ]
+  }
+ ]
+}
