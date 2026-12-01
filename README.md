@@ -8,7 +8,8 @@ informe final en LaTeX.
 vinculada a la minería— entre agosto de 2025 y julio de 2026, y qué de ella llega
 a la radio local de Amazonas?
 
-El resultado está en [`informe/informe.pdf`](informe/informe.pdf) (dos páginas).
+El resultado está en [`informe/informe.pdf`](informe/informe.pdf) (dos páginas) y en
+una presentación de cuatro diapositivas ([`presentacion/`](presentacion/)).
 
 ## Qué se hizo
 
@@ -29,6 +30,10 @@ El resultado está en [`informe/informe.pdf`](informe/informe.pdf) (dos páginas
    (`datos/radios_otros.csv`).
 5. **Informe.** Dos páginas en LaTeX con la pregunta, las fuentes, una tabla de
    la Defensoría, una de las radios, un hallazgo y las limitaciones.
+6. **Presentación.** Cuatro diapositivas hechas como artifact de Claude (tipo
+   Slides): la pregunta, una tabla con las cifras exactas de los CSV, el hallazgo
+   y un error de la fuente detectado al verificar (agosto 2025: las actividades
+   socioambientales suman 100 con un TOTAL de 98) y cómo se detectó.
 
 ## De dónde vienen los datos
 
@@ -60,7 +65,16 @@ datos/
   radios_otros.csv      tramos de música, publicidad y ruido
 informe/
   informe.tex, informe.pdf
+presentacion/           fuente de la presentación (artifact Slides de Claude)
+  deck.json             índice: título, orden de diapositivas, secciones y tipografías
+  deck.css              estilos compartidos
+  slides/               una diapositiva por archivo: pregunta, tabla, hallazgo, error
 ```
+
+Los archivos de `presentacion/` son la fuente de la presentación tal como se
+publicó en Claude; cada diapositiva es un `<section>` de HTML de 1920×1080 con sus
+notas para el expositor en `<aside>`. Para verla se abre el artifact en Claude,
+desde donde también se exporta a PowerPoint o PDF.
 
 Los CSV de la Defensoría incluyen la fila `TOTAL` de cada cuadro; fíltrala si no
 la necesitas.

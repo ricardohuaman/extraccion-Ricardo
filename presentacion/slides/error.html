@@ -1,0 +1,24 @@
+<section id="error" class="error">
+<p class="ceja">Un error encontrado al verificar</p>
+<h2 class="titulo">Agosto 2025: el reporte dice 98 conflictos socioambientales, pero sus filas suman 100</h2>
+<div class="columnas">
+<div class="suma">
+<p class="linea">Minería 59</p>
+<p class="linea">Hidrocarburos 30</p>
+<p class="linea">Residuos y saneamiento 6</p>
+<p class="linea">Otros 3</p>
+<p class="linea">Energía 1 · Forestales 1 · Agroindustrial 0</p>
+<p class="total">Suma 100 ≠ TOTAL 98</p>
+</div>
+<div class="pasos">
+<h3>Cómo lo detecté</h3>
+<ol>
+<li>extraer_cuadros.py compara la suma de las filas de cada cuadro con su fila TOTAL, y este cuadro dio aviso.</li>
+<li>Recorté la imagen original del reporte 258: el OCR había leído bien, el error está en la fuente.</li>
+<li>Lo confirman los porcentajes: 59 de 98 es 60,2 %, pero el reporte imprime 62,2 %, y sus porcentajes suman 103,4 %.</li>
+</ol>
+</div>
+</div>
+<p class="pie">Fuente: datos/socioambientales_por_actividad.csv (2025-08); el CSV conserva las cifras del reporte.</p>
+<aside>Este es el tipo de error que solo aparece si se verifica. La validación automática de sumas lo marcó; luego comparé con el recorte del escaneo para descartar un fallo del OCR. No corregí las cifras en el CSV porque no sé cuál de los números es el bueno: lo dejé tal como lo publica la Defensoría y lo anoté.</aside>
+</section>
